@@ -9,9 +9,10 @@
   <link href=" style.css" rel="stylesheet">
   <script src="asset/js/bootstrap.min.js"></script>
   <script src="jquery.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 
-<body>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
 
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="navbar">
@@ -33,94 +34,135 @@
   </nav>
 
   <!-- Hero Section -->
-  <section class="py-5 bg-light" id="home">
-  <section class="vh-100 d-flex align-items-center text-white hero-bg" id="hero">
+  <section class="py-5 bg-light" id="home" style="scroll-margin-top: 300px;">
+    <section class="vh-100 d-flex align-items-center text-white hero-bg" id="hero">
+      <div class="container text-center">
+        <h1 class="display-4">JV AQUATIC</h1>
+        <p class="lead">Live Bearers Indonesia</p>
+        <a href="#galeri" class="btn btn-light mt-3">Lihat</a>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section class="py-5 bg-light" id="tentang" style="scroll-margin-top: 300px;">
+      <div class="container">
+        <h2 class="text-center mb-4">Tentang</h2>
+        <p class="text-center">Ikan platy adalah ikan hias air tawar dari genus Xiphophorus, yang mencakup beberapa
+          spesies seperti Xiphophorus maculatus (platy selatan) dan Xiphophorus variatus (platy variatus), serta
+          hibridanya. Ikan ini berasal dari Amerika Tengah, dikenal karena reproduksi viviparous (melahirkan anak),
+          sifatnya yang ramah, dan warna-warnanya yang indah, menjadikannya populer di dunia akuarium. </p>
+        <P class="text-center">Ciri-ciri Ikan Platy
+          Reproduksi Viviparous
+          : Ikan platy melahirkan anak-anaknya secara langsung, bukan bertelur, karena telah mengalami fertilisasi
+          internal.
+          Jantan dan Betina
+          : Jantan memiliki gonopodium (sirip dubur berbentuk tongkat) untuk reproduksi, sedangkan betina memiliki sirip
+          dubur berbentuk kipas.
+          Ukuran
+          : Umumnya berukuran kecil, dengan panjang maksimal sekitar 6-7 cm tergantung spesiesnya.
+          Warna
+          : Banyak variasi warna yang indah seperti merah, oranye, kuning, atau kombinasi warna, yang merupakan hasil
+          pembiakan silang. </p>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="py-5" id="galeri" style="scroll-margin-top: 300px;">
+      <div class="container">
+        <h2 class="text-center mb-4">Galeri</h2>
+        <div class="row" id="gallery-container">
+          <!-- Karya akan di-load dari PHP -->
+        </div>
+      </div>
+    </section>
     <div class="container text-center">
-      <h1 class="display-4">JV AQUATIC</h1>
-      <p class="lead">Live Bearers Indonesia</p>
-      <a href="#galeri" class="btn btn-light mt-3">Lihat</a>
-    </div>
-  </section>
-
-  <!-- Tentang -->
-  <section class="py-5 bg-light" id="tentang" style="scroll-margin-top: 300px;">
-    <div class="container">
-      <h2 class="text-center mb-4">Tentang</h2>
-      <p class="text-center">Ikan platy adalah ikan hias air tawar dari genus Xiphophorus, yang mencakup beberapa
-        spesies seperti Xiphophorus maculatus (platy selatan) dan Xiphophorus variatus (platy variatus), serta
-        hibridanya. Ikan ini berasal dari Amerika Tengah, dikenal karena reproduksi viviparous (melahirkan anak),
-        sifatnya yang ramah, dan warna-warnanya yang indah, menjadikannya populer di dunia akuarium. </p>
-      <P class="text-center">Ciri-ciri Ikan Platy
-        Reproduksi Viviparous
-        : Ikan platy melahirkan anak-anaknya secara langsung, bukan bertelur, karena telah mengalami fertilisasi
-        internal.
-        Jantan dan Betina
-        : Jantan memiliki gonopodium (sirip dubur berbentuk tongkat) untuk reproduksi, sedangkan betina memiliki sirip
-        dubur berbentuk kipas.
-        Ukuran
-        : Umumnya berukuran kecil, dengan panjang maksimal sekitar 6-7 cm tergantung spesiesnya.
-        Warna
-        : Banyak variasi warna yang indah seperti merah, oranye, kuning, atau kombinasi warna, yang merupakan hasil
-        pembiakan silang. </p>
-    </div>
-  </section>
-
-  <!-- Galeri -->
-  <section class="py-5" id="galeri" style="scroll-margin-top: 300px;">
-    <div class="container">
-      <h2 class="text-center mb-4">Galeri</h2>
-      <div class="row" id="gallery-container">
-        <!-- Karya akan di-load dari PHP -->
-      </div>
-    </div>
-  </section>
-  <div class="container text-center">
-    <div class="row">
-      <div class="col">
-        <div class="container">
-          <div class="card" style="width: 18rem;">
-            <img src="image5.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">Blood Red Caulyflower</h5>
+      <div class="row">
+        <div class="col">
+          <div class="container">
+            <div class="card" style="width: 18rem;">
+              <img src="image5.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Blood Red Caulyflower</h5>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="col">
-        <div class="container">
-          <div class="card" style="width: 18rem;">
-            <img src="image4.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">Yellow Hamburg highfin</h5>
+        <div class="col">
+          <div class="container">
+            <div class="card" style="width: 18rem;">
+              <img src="image4.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Yellow Hamburg highfin</h5>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="col">
-        <div class="container">
-          <div class="card" style="width: 18rem;">
-            <img src="IMAGE6.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-              <h5 class="card-title">kohaku double Swordtail highfin </h5>
+        <div class="col">
+          <div class="container">
+            <div class="card" style="width: 18rem;">
+              <img src="IMAGE6.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">kohaku double Swordtail highfin </h5>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- Artikel -->
-      <section class="py-5 bg-light" id="kontak" style="scroll-margin-top: 300px;">
-        <div class="container">
-          <h2 class="text-center mb-4">👇Order Here👇</h2>
-          <p class="mb-1">📞 WhatsApp: <a href="https://wa.me/6282314056422"
-              class="text-decoration-none">082314056422</a></p>
-          <p class="mb-1">📧 emai: ferdynurihsan@gmail.com</p>
+        <!-- Artikel -->
+        <section class="py-5 bg-light" id="kontak" style="scroll-margin-top: 300px;">
+          <div class="container">
+            <h2 class="text-center mb-4">👇Order Here👇</h2>
+            <p class="mb-1">📞 WhatsApp: <a href="https://wa.me/6282314056422"
+                class="text-decoration-none">082314056422</a></p>
+            <p class="mb-1">📧 emai: ferdynurihsan@gmail.com</p>
 
-          <div class="row" id="article-container">
-            <!-- Artikel akan di-load dari PHP -->
+            <div class="row" id="article-container">
+              <!-- Artikel akan di-load dari PHP -->
+            </div>
           </div>
-        </div>
-      </section>
-      <!-- Rating -->
+        </section>
+
+        <!-- Grafik Penjualan -->
+        <section class="py-5 bg-light" id="grafik" style="scroll-margin-top: 300px;">
+          <div class="container">
+            <h2 class="text-center mb-4">Grafik Penjualan</h2>
+            <canvas id="salesChart" width="400" height="200"></canvas>
+          </div>
+        </section>
+
+        <script>
+          const ctx = document.getElementById('salesChart');
+          new Chart(ctx, {
+            type: 'bar', // bisa diganti 'line', 'pie', dll.
+            data: {
+              labels: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun'],
+              datasets: [{
+                label: 'Penjualan (ekor ikan)',
+                data: [50, 75, 60, 90, 120, 80],
+                backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                borderColor: 'rgba(54, 162, 235, 1)',
+                borderWidth: 1
+              }]
+            },
+            options: {
+              responsive: true,
+              animation: false,   // 👉 animasi dimatikan
+              plugins: {
+                legend: {
+                  display: true
+                }
+              },
+              scales: {
+                y: {
+                  beginAtZero: true
+                }
+              }
+            }
+          });
+        </script>
+
+
+        <!-- Rating -->
         <div class="container">
           <h2 class="text-center mb-4">Beri Rating</h2>
           <form action="simpan_rating.php" method="POST">
@@ -137,24 +179,24 @@
             <button type="submit" class="btn btn-success">Kirim Rating</button>
           </form>
         </div>
-      </section>
-      <!-- Kontak -->
-      <section class="py-5" id="komentar" style="scroll-margin-top: 300px;">
-        <div class="container">
-          <h2 class="text-center mb-4">Komentar</h2>
-          <form>
-            <div class="mb-3">
-              <label for="name" class="form-label">Nama</label>
-              <input type="text" class="form-control" id="name" />
-            </div>
-            <div class="mb-3">
-              <label for="message" class="form-label">Beri Komentar</label>
-              <textarea class="form-control" id="message" rows="4"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Kirim</button>
-          </form>
+  </section>
+  <!-- Kontak -->
+  <section class="py-5" id="komentar" style="scroll-margin-top: 300px;">
+    <div class="container">
+      <h2 class="text-center mb-4">Komentar</h2>
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Nama</label>
+          <input type="text" class="form-control" id="name" />
         </div>
-      </section>
+        <div class="mb-3">
+          <label for="message" class="form-label">Beri Komentar</label>
+          <textarea class="form-control" id="message" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Kirim</button>
+      </form>
+    </div>
+  </section>
 
 </body>
 
