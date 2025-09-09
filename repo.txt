@@ -1,2 +1,2 @@
-link: https://github.com/ferdynur/Latihan-Bootstrap
+link: https://github.com/ferdynur/Latihan-Bootstrap/tree/latihanJS
 http: https://github.com/ferdynur/Latihan-Bootstrap.git
